@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.content-body p {
+  font-family: monospace;
+  font-size: 15px;
+}
+.padding {
+  padding: 20px;
+}
+.heading {
+  text-align: center;
+  margin: 0px 80px 40px 80px;
+  border-radius: 10px;
+  color: white;
+}
+.font-weight {
+  font-weight: bold;
+}
+.introduction {
+  margin-top: 10px;
+}
+.margin-top {
+  margin-top: 30px;
+}
+.contact {
+  background-color: black;
+  color: white;
+  padding: 200px;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.social {
+  float: left;
+  margin-inline-start: 570px;
+  background-color: black;
+}
+.clear-fix {
+  clear: left;
+}
+h1 {
+  font-size: 70px;
+}
+h2 {
+  font-size: 30px;
+}
+.about {
+  color: white;
+  padding: 70px;
+  background-color: #222;
+  border-radius: 30px;
+  margin: 0px 70px 30px 70px;
+}
+.ready {
+  text-align: center;
+}
+.clear-fix {
+  clear: right;
+}
+body {
+  background-color: black;
+}
+.image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+.image {
+  float: left;
+  margin-inline-start: 280px;
+}
+.clear-fix {
+  clear: left;
+}
+.icon {
+  float: left;
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+}
+.clear-fix {
+  clear: left;
+}
+.y {
+  padding: 0px 700px 0px 40px;
+}
+.margin-bottom {
+  margin-bottom: 10px;
+}
